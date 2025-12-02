@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ENDEMIC - ENsemble of Deterministic & Machine-learning Infection Classifiers for Contact Networks</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 900px; margin: 40px auto; padding:0 20px; background: #f4f6fa;}
+    h1 { color: #253045; }
+    h2 { color: #253045; margin-top: 0;}
+    .member-container { display: flex; flex-wrap: wrap; gap: 36px; margin-bottom: 40px;}
+    .member { background: #fff; border-radius: 10px; box-shadow: 0 2px 6px #0001; padding: 16px 24px; width: 260px; text-align: center;}
+    .member img { width: 100px; height: 100px; object-fit: cover; border-radius: 50%; margin-bottom: 10px; border: 2px solid #c6d2eb;}
+    .links { margin-bottom: 32px;}
+    .links a { background: #4672fa; color: #fff; padding: 8px 18px; border-radius: 4px; margin-right: 18px; text-decoration: none;}
+    .summary, .results { background: #fff; padding: 20px 24px; border-radius: 10px; box-shadow: 0 2px 8px #0001; margin-bottom: 32px;}
+    .results ul { line-height: 1.8;}
+    @media (max-width: 600px) {
+      .member-container { flex-direction: column; align-items: center;}
+      .member { width: 95%;}
+    }
+  </style>
+</head>
+<body>
+
+  <h1>ENDEMIC: ENsemble of Deterministic & Machine-learning Infection Classifiers for Contact Networks</h1>
+
+  <div class="member-container">
+    <div class="member">
+      <img src="portraits/harini.png" alt="Harinishree Sathu">
+      <div><strong>Harinishree Sathu</strong></div>
+      <div>College of Computing, Georgia Institute of Technology</div>
+      <div>Atlanta, GA, USA</div>
+      <a href="mailto:hsathu3@gatech.edu">hsathu3@gatech.edu</a>
+    </div>
+    <div class="member">
+      <img src="portraits/meghana.JPG" alt="Meghana Kotcherlakota">
+      <div><strong>Meghana Kotcherlakota</strong></div>
+      <div>College of Computing, Georgia Institute of Technology</div>
+      <div>Atlanta, GA, USA</div>
+      <a href="mailto:megkotch@gatech.edu">megkotch@gatech.edu</a>
+    </div>
+    <div class="member">
+      <img src="portraits/nandita.png" alt="Nandita Narayanan">
+      <div><strong>Nandita Narayanan</strong></div>
+      <div>College of Computing, Georgia Institute of Technology</div>
+      <div>Atlanta, GA, USA</div>
+      <a href="mailto:nnarayanan36@gatech.edu">nnarayanan36@gatech.edu</a>
+    </div>
+  </div>
+
+  <div class="links">
+    <a href="ENDEMIC_report.pdf" target="_blank">PDF Write-Up</a>
+    <a href="ENDEMIC_software.tar.gz" target="_blank">Software Tar-ball</a>
+  </div>
+
+  <div class="summary">
+    <h2>Project Summary</h2>
+    <p>
+      This project tackles the ongoing challenge of balancing accuracy and interpretability in epidemiological forecasting. We developed a hybrid ensemble model that integrates a mechanistic SEIR compartmental model with a Graph Neural Network (GNN) classifier. The ensemble leverages infection probabilities from the mechanistic model and node risk scores from the GNN, combining them to predict individual infection risks across networked contacts.</p>
+    <p>
+      For interpretability, we applied GNNExplainer to the GNN component, highlighting influential nodes for each prediction. Our method demonstrates both superior predictive power and actionable insights for epidemiological decision-making. The robustness and generalizability of the approach were validated by deploying the trained ensemble (without retraining) on a distinct synthetic contact network, confirming consistent performance across datasets.
+    </p>
+  </div>
+
+  <div class="results">
+    <h2>Results</h2>
+    <ul>
+      <li><strong>Model Performance:</strong> The hybrid ensemble achieved superior accuracy compared to standalone mechanistic or GNN models, demonstrating effective integration of both approaches.</li>
+      <li><strong>Interpretability:</strong> GNNExplainer successfully identified key nodes and network structures driving infection predictions, providing actionable insights for intervention strategies.</li>
+      <li><strong>Generalizability:</strong> The trained ensemble maintained robust performance when applied to unseen synthetic contact networks without retraining, validating its transferability across different network topologies.</li>
+      <li><strong>Ensemble Strategies:</strong> Simple ensemble combination methods effectively merged mechanistic infection probabilities with GNN risk scores to produce reliable individual-level predictions.</li>
+    </ul>
+  </div>
+
+</body>
+</html>
